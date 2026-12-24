@@ -1,0 +1,71 @@
+# Moss Hollow — Canonical Omarchy 4.5+ Base24 Dark Palette
+# Misty pine slate (#2d3b3a), olive moss, forest fern, cedar ochre, warm amber, rainwater creek, lichen stone.
+
+mode = "dark"
+theme_type = "dark"
+
+# Core UI roles
+accent = "#828d52"
+cursor = "#d1c9b3"
+foreground = "#d1c9b3"
+background = "#2d3b3a"
+selection_foreground = "#1f2928"
+selection_background = "#a7c080"
+active_border_color = "#828d52"
+
+# Canonical short & long Omarchy surface / text roles (both sets required)
+bg = "#2d3b3a"
+dark_bg = "#263332"
+darker_bg = "#1f2928"
+base11 = "#182120" # Undergrowth Shadow
+lighter_bg = "#374745"
+dark_background = "#263332"
+darker_background = "#1f2928"
+lighter_background = "#374745"
+
+fg = "#d1c9b3"
+dark_fg = "#8a8a7e"
+light_fg = "#ddd5c0"
+bright_fg = "#eae3d0"
+dark_foreground = "#8a8a7e"
+light_foreground = "#ddd5c0"
+bright_foreground = "#eae3d0"
+
+selection = "#3f4f4c"
+muted = "#73827d"
+
+# Semantic hues — faithful Everforest × Miasma palette (zero pink/purple)
+red = "#bd6d5a"
+green = "#658f65"
+yellow = "#c29b56"
+blue = "#828d52"
+magenta = "#bb7744"
+purple = "#bb7744"
+cyan = "#6f91a3"
+orange = "#e69875"
+brown = "#685742"
+
+bright_red = "#d88773"
+bright_green = "#7d9f61"
+bright_yellow = "#dbbc7f"
+bright_blue = "#a7c080"
+bright_magenta = "#e69875"
+bright_cyan = "#7fbbb3"
+
+# ANSI 0–15
+color0 = "#2d3b3a"
+color1 = "#bd6d5a"
+color2 = "#658f65"
+color3 = "#c29b56"
+color4 = "#828d52"
+color5 = "#bb7744"
+color6 = "#6f91a3"
+color7 = "#d1c9b3"
+color8 = "#73827d"
+color9 = "#d88773"
+color10 = "#7d9f61"
+color11 = "#dbbc7f"
+color12 = "#a7c080"
+color13 = "#e69875"
+color14 = "#7fbbb3"
+color15 = "#eae3d0"

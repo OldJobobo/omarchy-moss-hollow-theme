@@ -1,0 +1,65 @@
+# Moss Hollow btop theme — Misty Pine Slate (#2d3b3a), Olive Moss, Cedar Amber, Rainwater Creek
+theme[main_bg]="#2d3b3a"
+theme[main_fg]="#d1c9b3"
+theme[title]="#eae3d0"
+theme[hi_fg]="#a7c080"
+theme[selected_bg]="#374745"
+theme[selected_fg]="#eae3d0"
+theme[inactive_fg]="#73827d"
+theme[graph_text]="#8a8a7e"
+theme[meter_bg]="#374745"
+theme[proc_misc]="#a7c080"
+
+# Box outlines — original Moss Hollow cedar/fern/clay/olive roles
+theme[cpu_box]="#bb7744"
+theme[mem_box]="#658f65"
+theme[net_box]="#bd6d5a"
+theme[proc_box]="#828d52"
+theme[div_line]="#56635f"
+
+# Temperature graph
+theme[temp_start]="#658f65"
+theme[temp_mid]="#c29b56"
+theme[temp_end]="#bd6d5a"
+
+# CPU graph
+theme[cpu_start]="#6f91a3"
+theme[cpu_mid]="#828d52"
+theme[cpu_end]="#bb7744"
+
+# Mem/Disk meters
+theme[free_start]="#bb7744"
+theme[free_mid]="#828d52"
+theme[free_end]="#6f91a3"
+theme[cached_start]="#828d52"
+theme[cached_mid]="#6f91a3"
+theme[cached_end]="#bb7744"
+theme[available_start]="#c29b56"
+theme[available_mid]="#bd6d5a"
+theme[available_end]="#d88773"
+theme[used_start]="#658f65"
+theme[used_mid]="#7d9f61"
+theme[used_end]="#a7c080"
+
+# Network graphs
+theme[download_start]="#c29b56"
+theme[download_mid]="#bb7744"
+theme[download_end]="#e69875"
+theme[upload_start]="#658f65"
+theme[upload_mid]="#6f91a3"
+theme[upload_end]="#7fbbb3"
+
+# Process graph
+theme[process_start]="#6f91a3"
+theme[process_mid]="#828d52"
+theme[process_end]="#bb7744"
+
+# Graph gradient
+theme[gradient_color_0]="#2d3b3a"
+theme[gradient_color_1]="#374745"
+theme[gradient_color_2]="#56635f"
+theme[gradient_color_3]="#73827d"
+theme[gradient_color_4]="#828d52"
+theme[gradient_color_5]="#8a8a7e"
+theme[gradient_color_6]="#a7c080"
+theme[gradient_color_7]="#c2c2b0"

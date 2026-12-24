@@ -1,0 +1,71 @@
+/* Moss Hollow — GTK3 / GTK4 / Libadwaita Palette Tokens */
+@define-color background #2d3b3a;
+@define-color dark_bg #263332;
+@define-color darker_bg #1f2928;
+@define-color lighter_bg #374745;
+@define-color foreground #d1c9b3;
+@define-color muted #73827d;
+
+@define-color black #2d3b3a;
+@define-color red #bd6d5a;
+@define-color green #658f65;
+@define-color yellow #c29b56;
+@define-color blue #828d52;
+@define-color magenta #bb7744;
+@define-color cyan #6f91a3;
+@define-color white #d1c9b3;
+@define-color bright_black #73827d;
+@define-color bright_red #d88773;
+@define-color bright_green #7d9f61;
+@define-color bright_yellow #dbbc7f;
+@define-color bright_blue #a7c080;
+@define-color bright_magenta #e69875;
+@define-color bright_cyan #7fbbb3;
+@define-color bright_white #eae3d0;
+
+@define-color accent_bg_color #a7c080;
+@define-color accent_fg_color #1f2928;
+@define-color accent_color #a7c080;
+
+@define-color window_bg_color @background;
+@define-color window_fg_color @foreground;
+@define-color view_bg_color @dark_bg;
+@define-color view_fg_color @foreground;
+@define-color sidebar_bg_color @dark_bg;
+@define-color sidebar_fg_color @foreground;
+@define-color sidebar_backdrop_color @darker_bg;
+@define-color headerbar_bg_color @background;
+@define-color headerbar_fg_color @foreground;
+@define-color headerbar_backdrop_color @dark_bg;
+@define-color card_bg_color @lighter_bg;
+@define-color card_fg_color @foreground;
+@define-color popover_bg_color @dark_bg;
+@define-color popover_fg_color @foreground;
+@define-color dialog_bg_color @background;
+@define-color dialog_fg_color @foreground;
+
+@define-color destructive_bg_color @red;
+@define-color destructive_fg_color @darker_bg;
+@define-color destructive_color @bright_red;
+@define-color error_bg_color @red;
+@define-color error_fg_color @darker_bg;
+@define-color error_color @bright_red;
+@define-color success_bg_color @green;
+@define-color success_fg_color @darker_bg;
+@define-color success_color @bright_green;
+@define-color warning_bg_color @yellow;
+@define-color warning_fg_color @darker_bg;
+@define-color warning_color @bright_yellow;
+@define-color borders alpha(@foreground, 0.14);
+
+/* GTK3 compatibility */
+@define-color theme_fg_color @foreground;
+@define-color theme_text_color @foreground;
+@define-color theme_bg_color @background;
+@define-color theme_base_color @dark_bg;
+@define-color theme_selected_bg_color #a7c080;
+@define-color theme_selected_fg_color #1f2928;
+@define-color insensitive_bg_color @background;
+@define-color insensitive_fg_color @muted;
+@define-color content_view_bg @dark_bg;
+@define-color text_view_bg @dark_bg;

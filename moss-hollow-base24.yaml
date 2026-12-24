@@ -1,0 +1,30 @@
+system: "base24"
+name: "Moss Hollow"
+slug: "moss-hollow"
+author: "OldJobobo"
+variant: "dark"
+palette:
+  base00: "#2D3B3A" # Misty Pine Slate (bg)
+  base01: "#263332" # Deep Hollow Slate (dark_bg)
+  base02: "#374745" # Damp Slate Ledge (lighter_bg)
+  base03: "#73827D" # Lichen Mist (muted / color8)
+  base04: "#8A8A7E" # Driftwood Stone (dark_fg)
+  base05: "#D1C9B3" # Lichen Parchment (fg / color7)
+  base06: "#DDD5C0" # Warm Fog (light_fg)
+  base07: "#EAE3D0" # Sunlit Lichen (bright_fg / color15)
+  base08: "#BD6D5A" # Clay Rust (red / color1)
+  base09: "#E69875" # Warm Apricot Sap (orange)
+  base0A: "#C29B56" # Miasma Ochre (yellow / color3)
+  base0B: "#658F65" # Forest Fern (green / color2)
+  base0C: "#6F91A3" # Rainwater Creek (cyan / color6)
+  base0D: "#828D52" # Olive Moss (accent / blue / color4)
+  base0E: "#BB7744" # Cedar Amber (magenta / purple / color5)
+  base0F: "#685742" # Peat Bark (brown)
+  base10: "#1F2928" # Deepest Hollow (darker_bg)
+  base11: "#182120" # Undergrowth Shadow
+  base12: "#D88773" # Sunlit Terracotta (bright_red / color9)
+  base13: "#DBBC7F" # Warm Sandstone (bright_yellow / color11)
+  base14: "#7D9F61" # Wet Moss (bright_green / color10)
+  base15: "#7FBBB3" # Mist Seafoam (bright_cyan / color14)
+  base16: "#A7C080" # Sage Lichen Leaf (bright_blue / color12)
+  base17: "#E69875" # Warm Apricot Sap (bright_magenta / color13)

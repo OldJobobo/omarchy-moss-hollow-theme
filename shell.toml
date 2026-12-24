@@ -1,0 +1,168 @@
+# Omarchy shell visual tokens for Moss Hollow.
+
+[bar]
+background       = "#2d3b3a"
+background-alpha = 0.94
+text             = "#d1c9b3"
+active           = "#a7c080"
+scale-with-font  = true
+size-horizontal  = 28
+size-vertical    = 30
+
+[hyprland]
+active-border            = "rgb(a7c080) rgb(828d52) 90deg"
+active-border-foreground = "rgb(c2c2b0) rgb(a7c080) 90deg"
+
+[controls]
+normal-color        = "#d1c9b3"
+normal-fill-alpha   = 0.05
+normal-border       = "#828d52"
+normal-border-width = 1
+normal-border-alpha = 0.34
+
+hover-cursor-color        = "#ddd5c0"
+hover-cursor-fill-alpha   = 0.11
+hover-cursor-border       = "#a7c080"
+hover-cursor-border-width = 1
+hover-cursor-border-alpha = 0.50
+
+focus-color        = "#eae3d0"
+focus-fill-alpha   = 0.16
+focus-border       = "#a7c080"
+focus-border-width = 1
+focus-border-alpha = 0.72
+
+selected-color        = "#eae3d0"
+selected-fill-alpha   = 0.22
+selected-border       = "#a7c080"
+selected-border-width = 0
+selected-border-alpha = 0.80
+
+pressed-color        = "#a7c080"
+pressed-fill-alpha   = 0.28
+selection-color      = "#828d52"
+selection-fill-alpha = 0.36
+
+[spacing]
+scale = 1.02
+scale-with-font = true
+control-gap = 8
+control-padding-x = 11
+control-padding-y = 6
+input-padding-y = 7
+control-height = 29
+popup-row-height = 30
+row-gap = 8
+row-padding-x = 13
+label-gap = 4
+panel-gap = 15
+panel-padding = 19
+popup-padding = 15
+dropdown-width = 246
+searchable-dropdown-width = 266
+number-field-width = 122
+searchable-popup-min-height = 224
+
+[font]
+base-size = 12
+caption = 10
+body-small = 11
+body = 12
+subtitle = 13
+title = 14
+heading = 16
+display = 24
+display-large = 28
+icon-small = 11
+icon = 14
+icon-large = 18
+
+[popups]
+background       = "#2d3b3a"
+background-alpha = 0.96
+text             = "#d1c9b3"
+border           = "#a7c080"
+border-alpha     = 0.86
+
+[tooltip]
+background       = "#263332"
+background-alpha = 0.97
+text             = "#d1c9b3"
+border           = "#a7c080"
+border-alpha     = 0.76
+
+[notifications]
+background       = "#2d3b3a"
+background-alpha = 0.96
+text             = "#d1c9b3"
+border           = "#a7c080"
+border-alpha     = 0.84
+countdown        = "#a7c080"
+
+[launcher]
+background                 = "#2d3b3a"
+background-alpha           = 0.96
+text                       = "#d1c9b3"
+border                     = "#a7c080"
+border-alpha               = 0.78
+border-width               = 2
+scrim                      = "#1f2928"
+scrim-alpha                = 0.56
+selected-background        = "#3c4d4a"
+selected-background-alpha  = 0.88
+selected-text              = "#eae3d0"
+selected-border            = "#a7c080"
+selected-border-alpha      = 0.88
+selected-border-width      = 0
+selected-border-width-left = 4
+
+[menu]
+background                 = "#2d3b3a"
+background-alpha           = 0.96
+text                       = "#d1c9b3"
+border                     = "#a7c080"
+border-alpha               = 0.78
+border-width               = 2
+scrim                      = "#1f2928"
+scrim-alpha                = 0.56
+selected-background        = "#3c4d4a"
+selected-background-alpha  = 0.88
+selected-text              = "#eae3d0"
+selected-border            = "#a7c080"
+selected-border-alpha      = 0.88
+selected-border-width      = 0
+selected-border-width-left = 4
+
+[polkit]
+background       = "#263332"
+background-alpha = 0.97
+text             = "#d1c9b3"
+text-error       = "#d88773"
+border           = "#a7c080"
+border-error     = "#d88773"
+border-alpha     = 0.94
+scrim            = "#1f2928"
+scrim-alpha      = 0.62
+accent           = "#a7c080"
+
+[lock]
+background       = "#263332"
+background-alpha = 0.94
+text             = "#d1c9b3"
+placeholder      = "#8a8a7e"
+text-error       = "#d88773"
+border           = "#a7c080"
+border-active    = "#a7c080"
+border-error     = "#d88773"
+border-alpha     = 0.94
+selection        = "#828d52"
+selection-alpha  = 0.44
+
+[image-picker]
+scrim                   = "#1f2928"
+scrim-alpha             = 0.58
+text                    = "#d1c9b3"
+selected-border         = "#a7c080"
+selected-border-alpha   = 1.0
+unselected-border       = "#56635f"
+unselected-border-alpha = 0.36
