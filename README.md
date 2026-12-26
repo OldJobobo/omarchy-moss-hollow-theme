@@ -20,17 +20,17 @@ Canonical colors live in [`colors.toml`](colors.toml) with 24/24 Base24 parity i
 
 ## Wallpapers & Ambient Motion
 
-Nine curated `4K` (`3840×2160`, `16:9`) overgrown-relic plates harmonized to Moss Hollow's misty pine-slate palette, paired with a native `2560×1440` misty god-ray boot intro (`backgrounds/intros/01-moss-cyclopean-ruin.mp4`) and nine seamless `2560×1440` multiplane depth-occluded rainforest loops (`01`–`09`) in `backgrounds/loops/`:
+Each 4K wallpaper matches the opening frame of a 12-second loop at 2560×1440 and 30 fps. A 4.5-second intro leads into Cyclopean Sentinel. Across the nine scenes, the wind catches the high branches first, then stirs the ivy, ferns and grasses below.
 
-- `01-moss-cyclopean-ruin.jpg` — Moss-overgrown stone sentinel before collapsed cyclopean ruins bathed in dynamic over-the-shoulder god-rays and fireflies *(hero · 1440p boot intro + multiplane hanging-vine, doorway & clearing fog, 3-phase dynamic god-ray & firefly loop)*
-- `02-moss-starship-raptors.jpg` — Moss-swallowed SpaceX Starship aft skirt and corroded Raptor bells sunken above a misty forest creek *(1440p multiplane braided waterfall, flowing creek, swaying hanging moss, rustling fern, 3-phase god-ray, firefly & bokeh foliage loop)*
-- `03-mossy-forest-car.jpg` — Overgrown 1980s Audi Sport Quattro S1 rally car tucked in a dark mossy rainforest grotto *(1440p multiplane grotto mist, 3-phase dynamic god-rays, firefly & bokeh foliage loop)*
-- `04-moss-portal-gateway.jpg` — Moss-draped monolithic stone portal with an ajar rusted steel door opening onto misty woods and a distant veiled stag *(1440p multiplane swaying ivy, doorway mist, 3-phase dynamic god-ray, fern & firefly loop)*
-- `05-moss-forest-schooner.jpg` — Collapsed weathered tall-ship hull reclaimed by sword ferns, lichen-draped rigging, and a rocky woodland creek *(1440p multiplane creek ripples, swaying rigging moss, clearing mist, 3-phase dynamic god-ray & firefly loop)*
-- `06-moss-lumon-terminal.jpg` — Abandoned retro corporate CRT terminal overtaken by vines and rain inside a ruined concrete forest bunker *(1440p multiplane bunker ceiling moss, outside valley mist, wet desk ripples, 3-phase dynamic god-ray & firefly loop)*
-- `07-moss-jade-horse.jpg` — Moss-crested weathered celadon jade horse sculpture half-submerged in a misty black forest tarn *(1440p multiplane tarn water ripples, drifting mist, 3-phase dynamic god-ray & reflected firefly loop)*
-- `08-moss-spiral-sinkhole.jpg` — Overgrown brutalist spiral stone stairwell descending into a flooded mossy abyss *(1440p multiplane hanging ivy, abyssal mist, stairwell rainwater ripples, 3-phase dynamic god-ray & firefly loop)*
-- `09-moss-nighthawks-diner.jpg` — Shattered, vine-draped corner diner reclaimed by rainforest fog with a distant stag in the alley mist *(1440p multiplane swaying ivy, street puddle ripples, alley mist, 3-phase dynamic god-ray & firefly loop)*
+- **01 · Cyclopean Sentinel** — Fireflies gather near the sentinel’s palm. Rain breaks up the reflection of the canopy at its feet.
+- **02 · Starship Raptors** — Water spills over the lip of an engine and scatters into spray in the creek.
+- **03 · Quattro Grotto** — A shaft of sunlight crosses the Audi Sport Quattro S1 as ferns brush the fender.
+- **04 · Portal Gateway** — Drops fall from the moss above the door. Beyond the threshold, a stag turns its head in the mist.
+- **05 · Forest Schooner** — The current splits around stones beneath the listing hull.
+- **06 · Lumon Terminal** — Ivy stirs against the cracked screen. Water drips from the roof into a puddle beside the keyboard.
+- **07 · Jade Horse** — Ripples break the reflection of the horse’s forelegs.
+- **08 · Spiral Sinkhole** — Water collects on the lowest steps, catching light from the opening above.
+- **09 · Nighthawks Diner** — Rain slants past the broken windows and dimples the puddles outside.
 
 ![Moss Hollow Field Archive Contact Sheet](wallpaper-contact-sheet.jpg)
 
